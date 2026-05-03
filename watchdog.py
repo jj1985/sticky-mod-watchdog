@@ -84,7 +84,7 @@ KEYCODE_TO_MOD = {kc: name for name, kcs in KEYCODES.items() for kc in kcs}
 
 DEFAULT_CONFIG = {
     "threshold_seconds": 5.0,
-    "monitor_modifiers": ["control"],
+    "monitor_modifiers": ["shift", "control", "option", "command", "fn"],
     "log_path": "~/Library/Logs/sticky-modifier-watchdog.log",
     "verbose": False,
     "phantom_log_throttle_seconds": 1.0,  # don't spam when stripping many phantom flags in a row
